@@ -12,6 +12,11 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        \App\Models\User::create([
+            'name' => 'Admin Tiga Sekawan',
+            'email' => 'admin@travel.com',
+            'password' => bcrypt('admin123'), // Gantilah password ini
+        ]);
         // \App\Models\User::factory(10)->create();
 
         // \App\Models\User::factory()->create([
